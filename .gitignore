@@ -1,0 +1,22 @@
+# Ignore environment files
+.env
+backend/.env
+frontend/.env
+
+# Ignore dependency folders
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Ignore lock and package files if you don’t want to upload them
+package-lock.json
+package.json
+backend/package.json
+backend/package-lock.json
+frontend/package.json
+frontend/package-lock.json
+
+# Ignore build and dist outputs
+dist/
+frontend/dist/
+backend/dist/
